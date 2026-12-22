@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Project_Magnetism"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Project_Magnetism)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Project_Magnetism"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"

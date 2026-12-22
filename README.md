@@ -1,5 +1,14 @@
 # Figures Guide for Academic Paper
 
+<!-- STANDARDS_BADGES_START -->
+[![CI](https://github.com/Runtime-Slayers/Project_Magnetism/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/Project_Magnetism/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Runtime-Slayers/Project_Magnetism/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/Project_Magnetism/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/Project_Magnetism/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/Project_Magnetism)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/Project_Magnetism)](https://api.reuse.software/info/github.com/Runtime-Slayers/Project_Magnetism)
+[![codecov](https://codecov.io/gh/Runtime-Slayers/Project_Magnetism/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/Project_Magnetism)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+<!-- STANDARDS_BADGES_END -->
+
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
